@@ -3,7 +3,7 @@ convert_to_miles = 0.621371
 d1 = k1*convert_to_miles
 print("Distance in miles: ", d1)
 
-new_distance = input("Do you want to convert another distance?" (Y/N))
+new_distance = input("Do you want to convert another distance? (Y/N): ")
 if new_distance == "Y":
     k2 = float(input("Enter enter distance in kilometers: "))
     d2 =  k2*convert_to_miles
